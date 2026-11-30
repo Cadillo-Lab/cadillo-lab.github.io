@@ -19,22 +19,22 @@
       "name": "Jesus Marin Diaz",
       "bio": "Ph.D. Student in Environmental Life Sciences",
       "image": "/images/team/Jesus2.png",
-      "role": "ELS Ph.D. student",
+      "role": "ELS Ph.D. Candidate",
       "backContent": "Jesus is a Ph.D. student in Environmental Life Sciences at Arizona State University, studying carbon fluxes and ecological modeling of peatlands in the Amazon forest.\n\nHe completed his undergraduate degree in Forest Engineering at La Molina National Agrarian University (Lima, Peru), specializing in remote sensing, forest ecology, and forest biodiversity. He then pursued a master's degree in Civil Engineering at the University of Engineering and Technology (Lima, Peru), focusing on the geomorphology of Amazonian rivers, analyzing multitemporal dynamics and morpho-spatial patterns that influence island formation and river migration.\n\nJesus has extensive experience in geographical information systems (GIS) and remote sensing analysis, producing geospatial elements related to forests and rivers. He has specialized in REDD+ (Reduction of Emissions from Deforestation and Degradation) projects, contributing to the formulation of project documents, baseline establishment for GHG emission levels, LULC maps, deforestation and degradation modeling, and quantifying emission reductions for the voluntary carbon market.\n\nHis main research interest is to evaluate the interactions between geomorphological dynamics of rivers and forest ecosystems, particularly how sediment and flood presence affect carbon fluxes and stocks. Through ecological modeling, he aims to establish connections between biotic and abiotic elements of the landscape at different scales, exploring intricate ecological relationships and patterns."
     },
     {
       "name": "Wanxiang Liu",
       "bio": "Ph.D. Candidate",
       "image": "/images/team/wanxiang.jpg",
-      "role": "EVO Ph.D. student",
+      "role": "EVO Ph.D. Candidate",
       "backContent": " Wanxiang Liu is a Ph.D. student in an Evolutionary Biology program. He is a Bioinformatician focused on studying methanogenesis and methanotrophy. His research uses computational modeling to understand how microbial activities affect atmospheric methane levels, particularly in wetlands and agricultural ecosystems. "
     },
     {
       "name": "Kiara Nicole Rodriguez",
-      "bio": "M.S. Student, Microbiology M.S. Program",
-      "image": "/images/team/test.gif",
-      "role": "Microbiology Ph.D. Candidate",
-      "backContent": "Kyleigh is a first year Master's student in the Microbiology program. She earned her B.S. in Microbiology from Northern Arizona University in 2024. Her background includes microbial ecology as well as industry experience, having worked for the United States Geological Survey as a Biologist and a Microbiologist Technician in cosmetic and hygiene microbiology testing. Kyleigh is broadly interested in how microbes interact within their environments and the ways these interactions help to shape ecosystems. She is currently working on the Howland methanotrophs project, focusing on isolating methanotrophs from soil samples. Kyleigh plans to transfer to a PhD program and aims to pursue a career in environmental research. "
+      "bio": "Ph.D. Student",
+      "image": "/images/team/img_0682_edited.png",
+      "role": "Microbiology Ph.D. Student",
+      "backContent": "Kiara Nicole D. Rodriguez is a Fulbright Foreign Student Program Scholar and a first-year PhD student in Microbiology at Arizona State University's School of Life Sciences, where she studies microbial ecology. She is also an Assistant Professor in the Microbiology Unit at the University of the Philippines Manila, currently on study leave, and has taught undergraduate and graduate courses in microbiology and biology since 2022.\nKiara earned her Master's degree in Microbiology from the University of the Philippines, where her research focused on hydrocarbon-degrading bacteria isolated from oil-contaminated coastal sediments in Guimaras, Philippines. Her work was recognized with the Young Researcher's Grant Award from the Philippine Society for Microbiology (PSM). She also served as the Aquatic Microbiology Division Representative of PSM for two years before beginning her doctoral studies.\nHer research interests span microbial ecology, environmental microbiology, and applied microbiology. In addition to studying hydrocarbon-degrading microorganisms, she has contributed to projects investigating cave microbiomes and antimicrobial resistance in wastewater from tertiary hospitals in the Philippines. Through her research, she aims to better understand microbial communities and their roles in methane cycling."
     }
   ],
   "postdocResearchers": [
@@ -54,10 +54,36 @@
       "role": "Biology and Conservation BS"
     },
     {
-      "name": "Lance West",
+      "name": "Juan Hernandez Fuentes",
       "bio": "Undergraduate researcher",
-      "image": "/images/team/lance.png",
-      "role": "Electrical Engineering BS"
+      "image": "/images/team/img_0696.jpg",
+      "role": "Student Researcher"
+    },
+    {
+      "name": "Jacob Vonnahme",
+      "image": "/images/team/images.png",
+      "role": "Student Researcher"
+    },
+    {
+      "name": "Jayden Tang",
+      "role": "Molecular Biology",
+      "image": "/images/team/img_0686.jpg"
+    },
+    {
+      "name": "Yahaira Escobedo",
+      "image": "/images/team/img_0679.jpg",
+      "role": "Student Researcher"
+    },
+    {
+      "name": "Noah Yang",
+      "image": "/images/team/_20261130161810_151_16.jpg",
+      "role": "Student Researcher"
+    },
+    {
+      "name": "Tabasum Tamima",
+      "bio": "MS Biological Sciences, St. Cloud State University",
+      "role": "Visiting Scholar",
+      "image": "/images/team/img_0704.jpg"
     }
   ],
   "alumni": {
@@ -139,6 +165,12 @@
     ],
     "honorsThesis": [
       {
+        "name": "Luka Olazabal Castillejo",
+        "degree": "Microbiology",
+        "thesisTitle": "Phenotypic Drivers of Growth Rate Variation in Heterotrophic Bacteria",
+        "year": 2025
+      },
+      {
         "name": "Natalie Blum",
         "degree": "Environmental Engineering",
         "year": 2023,
@@ -200,6 +232,23 @@
       }
     ],
     "undergraduateResearchers": [
+      {
+        "year": "2025-2026",
+        "researchers": [
+          {
+            "name": "Lance West",
+            "program": "Electrical Engineering"
+          },
+          {
+            "program": "Microbiology",
+            "name": "Octavio Diaz"
+          },
+          {
+            "name": "Kathy Kim",
+            "program": "Engineering"
+          }
+        ]
+      },
       {
         "year": "2024-2025",
         "researchers": [
