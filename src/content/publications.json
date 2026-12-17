@@ -5,6 +5,16 @@
   },
   "sections": [
     {
+      "nestLevel": 0,
+      "label": "2025",
+      "publications": [
+        {
+          "image": "/images/publications/publicationnew3.png",
+          "title": "test coming up"
+        }
+      ]
+    },
+    {
       "label": "2024",
       "nestLevel": 0,
       "publications": [
@@ -498,6 +508,9 @@
           "image": "/images/publications/42.png"
         }
       ]
+    },
+    {
+      "nestLevel": 0
     }
   ]
 }
